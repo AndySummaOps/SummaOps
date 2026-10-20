@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowRight, Mail, MapPin } from 'lucide-react'
 import { Logo } from '@/components/logo'
 
 const columns = [
@@ -66,19 +66,10 @@ export function SiteFooter() {
               <li className="flex items-center gap-2.5">
                 <Mail className="size-4 text-primary" />
                 <a
-                  href="mailto:hello@summaops.nl"
+                  href="mailto:jim@jai-summaops.nl"
                   className="transition-colors hover:text-foreground"
                 >
-                  hello@summaops.nl
-                </a>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <Phone className="size-4 text-primary" />
-                <a
-                  href="tel:+31000000000"
-                  className="transition-colors hover:text-foreground"
-                >
-                  +31 (0)6 00 00 00 00
+                  jim@jai-summaops.nl
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
@@ -97,8 +88,8 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-border pt-6 text-sm text-muted-foreground sm:flex-row">
-          <p>© {new Date().getFullYear()} SummaOps. Alle rechten voorbehouden.</p>
-          <p>Meer tijd, minder handmatig werk.</p>
+          <p>© {new Date().getFullYear()} JAI SummaOps. Alle rechten voorbehouden.</p>
+          <p>Minder handwerk, meer ondernemen.</p>
         </div>
       </div>
     </footer>

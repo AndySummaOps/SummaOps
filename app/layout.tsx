@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     'digitale groei MKB',
     'AI bedrijf Limburg',
   ],
-  authors: [{ name: 'SummaOps' }],
+  authors: [{ name: 'Andy Ermers' }, { name: 'Jim Ladeur' }],
   creator: 'SummaOps',
   openGraph: {
     type: 'website',

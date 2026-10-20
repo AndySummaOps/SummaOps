@@ -10,11 +10,13 @@ import { Reveal } from '@/components/reveal'
 import { PageHero } from '@/components/page-hero'
 import { SectionHeading } from '@/components/section-heading'
 import { CtaSection } from '@/components/cta-section'
+import { TeamCard } from '@/components/team-card'
+import { team } from '@/lib/team'
 
 export const metadata: Metadata = {
   title: 'Over ons — Slimmer werken met IT en AI',
   description:
-    'SummaOps helpt MKB-bedrijven slimmer werken met moderne IT- en AI-oplossingen. Praktisch toepasbaar, begrijpelijk uitgelegd en passend bij de dagelijkse praktijk.',
+    'Maak kennis met Andy Ermers en Jim Ladeur, de oprichters van SummaOps. Samen helpen ze MKB-bedrijven slimmer werken met praktische IT- en AI-oplossingen.',
 }
 
 const values = [
@@ -36,7 +38,7 @@ const values = [
   {
     icon: HeartHandshake,
     title: 'Partner voor de lange termijn',
-    text: 'We blijven betrokken na de lancering en groeien graag met je mee, stap voor stap.',
+    text: 'Wat we bouwen, draait zonder veel onderhoud. Heb je later vragen of nieuwe wensen, dan zijn we gewoon bereikbaar.',
   },
 ]
 
@@ -59,21 +61,26 @@ export default function OverOnsPage() {
           <Reveal>
             <div className="space-y-5 text-pretty leading-relaxed text-muted-foreground">
               <p className="text-lg text-foreground">
-                Veel MKB-bedrijven willen slimmer werken, maar weten niet waar te
-                beginnen. De techniek voelt ingewikkeld en de tijd ontbreekt.
-                Daar komen wij in beeld.
+                Minder handwerk, meer ondernemen: wij automatiseren wat
+                ondernemers tegenhoudt.
               </p>
               <p>
-                SummaOps vertaalt moderne IT en AI naar concrete oplossingen die
-                passen bij de dagelijkse praktijk van ondernemers. We kijken eerst
-                naar waar tijd verloren gaat en waar de grootste kansen liggen — en
-                bouwen daar gericht een oplossing omheen.
+                Andy Ermers en Jim Ladeur leerden elkaar kennen op de werkvloer.
+                Ze zagen al snel wat de ander kon, en ontdekten dat ze dezelfde
+                kijk hadden op het MKB: er liggen enorm veel kansen, maar veel
+                bedrijven worstelen met hoe ze die moeten pakken. AI is overal,
+                maar weinig ondernemers weten hoe ze het echt inzetten.
               </p>
               <p>
-                Geen overdreven beloftes of technische ruis. Wel praktische
-                systemen die werk uit handen nemen, overzicht geven en je bedrijf
-                klaarmaken voor de toekomst. Geworteld in Limburg, actief door heel
-                Nederland.
+                Daarom richtten ze in juli 2026 SummaOps op. De naam zegt waar we
+                voor gaan: <em>summa</em> staat voor het beste, <em>ops</em> voor
+                operations. Wij willen bedrijven de best mogelijke operations
+                geven, met IT en AI die het werk makkelijker maakt in plaats van
+                ingewikkelder.
+              </p>
+              <p>
+                We werken grotendeels online, en komen graag langs als dat beter
+                werkt. Geworteld in Limburg, actief door heel Nederland.
               </p>
             </div>
           </Reveal>
@@ -81,10 +88,10 @@ export default function OverOnsPage() {
           <Reveal delay={120}>
             <div className="grid gap-4 sm:grid-cols-2">
               {[
-                { k: 'Onze focus', v: 'Tijdwinst' },
-                { k: 'Onze aanpak', v: 'Maatwerk' },
-                { k: 'Onze stijl', v: 'Begrijpelijk' },
-                { k: 'Onze regio', v: 'NL & Limburg' },
+                { k: 'Opgericht', v: 'Juli 2026' },
+                { k: 'Oprichters', v: 'Andy & Jim' },
+                { k: 'Werkwijze', v: 'Online én op locatie' },
+                { k: 'Onze regio', v: 'Limburg & heel NL' },
               ].map((item, i) => (
                 <div
                   key={item.k}
@@ -100,6 +107,25 @@ export default function OverOnsPage() {
               ))}
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      <section id="team" className="px-5 py-16 sm:px-8 sm:py-24">
+        <div className="mx-auto max-w-6xl">
+          <Reveal>
+            <SectionHeading
+              label="Het team"
+              title="De mensen achter SummaOps"
+              description="Samen bepalen we welke kansen er bij jouw bedrijf liggen. Daarna bouwen we het, en leggen we in gewone taal uit wat we doen."
+            />
+          </Reveal>
+          <div className="mt-14 grid gap-5 lg:grid-cols-2">
+            {team.map((member, i) => (
+              <Reveal key={member.slug} delay={i * 80} className="h-full">
+                <TeamCard member={member} />
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 

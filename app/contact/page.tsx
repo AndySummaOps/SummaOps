@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Mail, Phone, MapPin, Clock, CheckCircle2 } from 'lucide-react'
+import { Mail, Laptop, MapPin, Clock, CheckCircle2 } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 import { PageHero } from '@/components/page-hero'
 import { ContactForm } from '@/components/contact-form'
@@ -14,14 +14,13 @@ const details = [
   {
     icon: Mail,
     label: 'E-mail',
-    value: 'hello@summaops.nl',
-    href: 'mailto:hello@summaops.nl',
+    value: 'jim@jai-summaops.nl',
+    href: 'mailto:jim@jai-summaops.nl',
   },
   {
-    icon: Phone,
-    label: 'Telefoon',
-    value: '+31 (0)6 00 00 00 00',
-    href: 'tel:+31000000000',
+    icon: Laptop,
+    label: 'Werkwijze',
+    value: 'Online, of bij jou op locatie',
   },
   { icon: MapPin, label: 'Regio', value: 'Limburg, Nederland' },
   { icon: Clock, label: 'Reactietijd', value: 'Binnen 1 werkdag' },
@@ -75,9 +74,10 @@ export default function ContactPage() {
                 <p className="font-semibold">Wat je kunt verwachten</p>
                 <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
                   {[
-                    'Een vrijblijvend en persoonlijk gesprek',
+                    'Een gratis en persoonlijk kennismakingsgesprek',
+                    'Een eerste analyse: waar loop je tegenaan, en wat kan beter?',
                     'Heldere uitleg zonder technisch jargon',
-                    'Concreet advies over jouw kansen',
+                    'Een realistisch beeld van wat er mogelijk is',
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
                       <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-primary" />

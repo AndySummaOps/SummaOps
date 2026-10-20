@@ -37,11 +37,26 @@ export const faqs: Faq[] = [
   {
     question: 'Hoe start een samenwerking?',
     answer:
-      'Met een vrijblijvend kennismakingsgesprek. We leren je bedrijf kennen, brengen de kansen in kaart en komen daarna met een helder voorstel. Pas als jij je goed voelt bij de aanpak, gaan we aan de slag.',
+      'Met een gratis kennismakingsgesprek. Daarin maken we samen een eerste analyse: waar loopt je bedrijf tegenaan en welke oplossingen zijn er? Daarna laten we zien wat we voor je kunnen bouwen. Pas als jij akkoord bent, gaan we aan de slag.',
+  },
+  {
+    question: 'Wat gebeurt er na de oplevering?',
+    answer:
+      'We bouwen oplossingen die zonder veel onderhoud blijven werken: opzetten en klaar. Heb je later toch vragen of nieuwe wensen, dan kun je ons altijd bereiken.',
+  },
+  {
+    question: 'Hoe snel reageren jullie?',
+    answer:
+      'We streven ernaar om je aanvraag binnen één werkdag te beantwoorden.',
+  },
+  {
+    question: 'Wie zitten er achter SummaOps?',
+    answer:
+      'SummaOps is in juli 2026 opgericht door Andy Ermers en Jim Ladeur. Samen bepalen ze welke kansen er bij een bedrijf liggen; Andy bouwt en implementeert de oplossingen. Je hebt dus altijd direct contact met de mensen die het werk doen.',
   },
   {
     question: 'Werken jullie alleen in Limburg?',
     answer:
-      'We zijn geworteld in Limburg, maar werken voor ondernemers door heel Nederland. Veel van onze samenwerking verloopt prima op afstand, met persoonlijk contact waar dat meerwaarde heeft.',
+      'We zijn geworteld in Limburg, maar werken voor ondernemers door heel Nederland. Het meeste werk doen we online, en we komen graag bij je langs als dat beter werkt.',
   },
 ]

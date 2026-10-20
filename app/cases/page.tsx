@@ -5,9 +5,9 @@ import { CtaSection } from '@/components/cta-section'
 import { cases } from '@/lib/cases'
 
 export const metadata: Metadata = {
-  title: 'Cases — Resultaten uit de praktijk',
+  title: 'Cases — Wat we bouwen',
   description:
-    'Anonieme praktijkvoorbeelden van hoe SummaOps MKB-bedrijven slimmer laat werken: van verhuurbedrijf tot dienstverlener en lokaal MKB.',
+    'Bekijk wat SummaOps bouwt voor MKB-bedrijven: de nieuwe website van Sonilux Verhuur en voorbeelden van automatisering en AI-assistenten.',
 }
 
 export default function CasesPage() {
@@ -17,11 +17,11 @@ export default function CasesPage() {
         label="Cases"
         title={
           <>
-            Echte resultaten,{' '}
-            <span className="text-gradient">echte tijdwinst</span>
+            Wat we bouwen,{' '}
+            <span className="text-gradient">en wat het oplevert</span>
           </>
         }
-        description="Onze klanten blijven anoniem, maar de resultaten zijn dat niet. Een aantal voorbeelden van hoe slimme oplossingen het dagelijks werk lichter maken."
+        description="SummaOps is in 2026 gestart. Hieronder ons eerste klantproject, en voorbeelden van oplossingen die we voor jouw bedrijf kunnen bouwen."
       />
 
       <section className="px-5 py-16 sm:px-8 sm:py-24">
@@ -31,7 +31,13 @@ export default function CasesPage() {
               <article className="overflow-hidden rounded-3xl border border-border bg-card/50">
                 <div className="flex flex-col gap-8 p-7 sm:p-10 lg:flex-row lg:items-start">
                   <div className="lg:w-64 lg:shrink-0">
-                    <span className="inline-flex items-center gap-2 rounded-full bg-primary/15 px-3.5 py-1.5 text-sm font-medium text-primary">
+                    <span
+                      className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-sm font-medium ${
+                        c.kind === 'klant'
+                          ? 'bg-primary/15 text-primary'
+                          : 'border border-border text-muted-foreground'
+                      }`}
+                    >
                       {c.label}
                     </span>
                     <div className="mt-5 flex flex-wrap gap-2">

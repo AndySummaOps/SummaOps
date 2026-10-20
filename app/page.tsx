@@ -21,6 +21,8 @@ import { services } from '@/lib/services'
 import { cases } from '@/lib/cases'
 import { faqs } from '@/lib/faqs'
 import { FaqList } from '@/components/faq-list'
+import { TeamAvatar } from '@/components/team-card'
+import { team } from '@/lib/team'
 
 export const metadata: Metadata = {
   title: 'Slimme IT- en AI-oplossingen voor het MKB',
@@ -87,28 +89,28 @@ const reasons = [
 const steps = [
   {
     n: '01',
-    title: 'Kennismaking',
-    text: 'We leren je bedrijf kennen en bespreken waar de grootste kansen en frustraties liggen.',
+    title: 'Gratis kennismaking',
+    text: 'We leren je bedrijf kennen en maken samen een eerste analyse: waar loop je tegenaan en waar liggen kansen?',
   },
   {
     n: '02',
-    title: 'Analyse van processen',
-    text: 'We brengen je huidige werkwijze in kaart en zoeken naar de plekken met de meeste tijdwinst.',
+    title: 'Oplossingen laten zien',
+    text: 'We laten zien welke oplossingen bij jouw bedrijf passen. Realistisch, zonder vakjargon of loze beloftes.',
   },
   {
     n: '03',
-    title: 'Voorstel',
-    text: 'Je krijgt een helder voorstel met een concrete aanpak, zonder verrassingen of vakjargon.',
+    title: 'Bouwen',
+    text: 'Ga je akkoord met het voorstel? Dan bouwen we de oplossing en houden we je onderweg op de hoogte.',
   },
   {
     n: '04',
-    title: 'Ontwikkeling',
-    text: 'We bouwen de oplossing in korte stappen en houden je onderweg betrokken en op de hoogte.',
+    title: 'Implementeren',
+    text: 'We zetten de oplossing in jouw bedrijf live en zorgen dat jij en je team ermee aan de slag kunnen.',
   },
   {
     n: '05',
-    title: 'Lancering & optimalisatie',
-    text: 'Na de lancering blijven we meekijken, bijsturen en verbeteren zodat het resultaat blijft groeien.',
+    title: 'Klaar',
+    text: 'Wat we bouwen, draait zonder veel onderhoud. Vragen of nieuwe wensen? We blijven bereikbaar.',
   },
 ]
 
@@ -343,21 +345,73 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* TEAM */}
+      <section className="px-5 py-20 sm:px-8 sm:py-28">
+        <div className="mx-auto max-w-7xl">
+          <Reveal>
+            <div className="grid items-center gap-10 rounded-3xl border border-border bg-card/50 p-8 sm:p-12 lg:grid-cols-[1.2fr_1fr]">
+              <div>
+                <SectionLabel>Wie we zijn</SectionLabel>
+                <h2 className="mt-5 text-balance text-3xl font-semibold tracking-tight sm:text-4xl">
+                  Twee ondernemers die het MKB{' '}
+                  <span className="text-gradient">verder willen helpen</span>
+                </h2>
+                <p className="mt-4 max-w-xl text-pretty leading-relaxed text-muted-foreground">
+                  Achter SummaOps zitten Andy Ermers en Jim Ladeur. Samen bepalen
+                  we welke kansen er bij jouw bedrijf liggen; Andy bouwt de
+                  oplossing. Je praat dus altijd direct met de mensen die het werk
+                  doen.
+                </p>
+                <Link
+                  href="/over-ons#team"
+                  className="group mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary"
+                >
+                  Maak kennis met het team
+                  <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
+                </Link>
+              </div>
+              <ul className="flex flex-col gap-4">
+                {team.map((member) => (
+                  <li
+                    key={member.slug}
+                    className="flex items-center gap-4 rounded-2xl border border-border bg-background/40 p-4"
+                  >
+                    <TeamAvatar member={member} className="size-14 text-lg" />
+                    <div>
+                      <p className="font-semibold">{member.name}</p>
+                      <p className="text-sm text-muted-foreground">
+                        {member.role}
+                      </p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       {/* CASES PREVIEW */}
       <section className="px-5 py-20 sm:px-8 sm:py-28">
         <div className="mx-auto max-w-7xl">
           <Reveal>
             <SectionHeading
               label="Cases"
-              title="Resultaten uit de praktijk"
-              description="Een paar voorbeelden van hoe we MKB-bedrijven slimmer hebben laten werken."
+              title="Wat we bouwen"
+              description="Ons eerste klantproject, en voorbeelden van wat we voor jouw bedrijf kunnen maken."
             />
           </Reveal>
           <div className="mt-14 grid gap-5 lg:grid-cols-3">
             {cases.map((c, i) => (
               <Reveal key={c.slug} delay={i * 80}>
                 <div className="flex h-full flex-col rounded-2xl border border-border bg-card/50 p-6">
-                  <span className="inline-flex w-fit items-center gap-2 rounded-full bg-primary/15 px-3 py-1 text-xs font-medium text-primary">
+                  <span
+                    className={`inline-flex w-fit items-center gap-2 rounded-full px-3 py-1 text-xs font-medium ${
+                      c.kind === 'klant'
+                        ? 'bg-primary/15 text-primary'
+                        : 'border border-border text-muted-foreground'
+                    }`}
+                  >
                     {c.label}
                   </span>
                   <div className="mt-5 space-y-4 text-sm">

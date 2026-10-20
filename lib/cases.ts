@@ -1,5 +1,7 @@
 export type CaseStudy = {
   slug: string
+  /** 'klant' = echt project; 'voorbeeld' = illustratie van wat we kunnen bouwen. */
+  kind: 'klant' | 'voorbeeld'
   label: string
   situation: string
   challenge: string
@@ -11,48 +13,51 @@ export type CaseStudy = {
 
 export const cases: CaseStudy[] = [
   {
-    slug: 'verhuurbedrijf',
-    label: 'Case: verhuurbedrijf',
+    slug: 'sonilux',
+    kind: 'klant',
+    label: 'Klant: Sonilux Verhuur',
     situation:
-      'Een regionaal verhuurbedrijf beheerde reserveringen, beschikbaarheid en facturatie grotendeels handmatig via losse bestanden en e-mail.',
+      'Sonilux verhuurt LED- en eventmaterialen in Limburg. De oude website was verouderd en leverde nauwelijks aanvragen op.',
     challenge:
-      'Dubbele boekingen, onduidelijke beschikbaarheid en veel tijd kwijt aan administratie. Bij drukte liep het systeem vast en ontstonden er fouten.',
+      'Bezoekers vonden niet snel wat ze zochten en klikten weg zonder contact op te nemen. Het aanbod aanpassen kostte bovendien veel moeite.',
     solution:
-      'We bouwden een centraal verhuur- en planningssysteem met realtime beschikbaarheid, automatische bevestigingen en facturatie. Reserveringen lopen nu via één overzichtelijke omgeving.',
+      'We bouwden een volledig nieuwe, moderne website met een overzichtelijke productcatalogus en een eenvoudig offerteformulier. Via een eigen beheeromgeving past Sonilux producten en categorieën zelf aan.',
     result:
-      'Minder handmatige administratie, geen dubbele boekingen meer en een team dat in één oogopslag ziet wat er beschikbaar is. Meer rust in de planning, ook tijdens piekmomenten.',
+      'Een professionele, snelle website die past bij het bedrijf, waar bezoekers direct een offerte kunnen aanvragen. En een aanbod dat Sonilux zelf actueel houdt, zonder ons te hoeven bellen.',
     problem:
-      'Reserveringen en facturatie liepen handmatig via losse bestanden, met dubbele boekingen tot gevolg.',
+      'Een verouderde website die geen aanvragen opleverde en lastig bij te werken was.',
+    tags: ['Websites', 'Maatwerk software'],
+  },
+  {
+    slug: 'verhuurbedrijf',
+    kind: 'voorbeeld',
+    label: 'Voorbeeld: planning & facturatie',
+    situation:
+      'Een verhuurbedrijf beheert reserveringen, beschikbaarheid en facturatie grotendeels handmatig via losse bestanden en e-mail.',
+    challenge:
+      'Dubbele boekingen, onduidelijke beschikbaarheid en veel tijd kwijt aan administratie. Bij drukte ontstaan er fouten.',
+    solution:
+      'Een centraal verhuur- en planningssysteem met realtime beschikbaarheid, automatische bevestigingen en facturatie. Reserveringen lopen via één overzichtelijke omgeving.',
+    result:
+      'Minder handmatige administratie, geen dubbele boekingen en een team dat in één oogopslag ziet wat er beschikbaar is.',
+    problem:
+      'Reserveringen en facturatie lopen handmatig via losse bestanden, met dubbele boekingen tot gevolg.',
     tags: ['Maatwerk software', 'Procesautomatisering'],
   },
   {
     slug: 'dienstverlener',
-    label: 'Case: dienstverlener',
+    kind: 'voorbeeld',
+    label: 'Voorbeeld: slimme assistent',
     situation:
-      'Een lokale dienstverlener kreeg dagelijks veel dezelfde vragen binnen en verwerkte aanvragen volledig met de hand.',
+      'Een dienstverlener krijgt dagelijks veel dezelfde vragen binnen en verwerkt aanvragen volledig met de hand.',
     challenge:
-      'Klanten moesten lang wachten op antwoord en het team verloor veel tijd aan repeterend mailverkeer en het overtypen van aanvraaggegevens.',
+      'Klanten wachten lang op antwoord en het team verliest veel tijd aan herhalend mailverkeer en het overtypen van gegevens.',
     solution:
-      'We zetten een slimme assistent op de website die veelgestelde vragen direct beantwoordt en aanvragen automatisch verzamelt en doorzet naar het juiste systeem.',
+      'Een slimme assistent op de website die veelgestelde vragen direct beantwoordt en aanvragen automatisch verzamelt en doorzet naar het juiste systeem.',
     result:
-      'Snellere reacties richting klanten, minder herhalend werk voor het team en aanvragen die netjes en compleet binnenkomen. Meer ruimte om aan het echte werk te besteden.',
+      'Snellere reacties naar klanten, minder herhalend werk en aanvragen die netjes en compleet binnenkomen.',
     problem:
-      'Veel dezelfde vragen en handmatige aanvraagverwerking zorgden voor trage reacties.',
+      'Veel dezelfde vragen en handmatige aanvraagverwerking zorgen voor trage reacties.',
     tags: ['AI-chatbots', 'Procesautomatisering'],
-  },
-  {
-    slug: 'lokaal-mkb',
-    label: 'Case: lokaal MKB-bedrijf',
-    situation:
-      'Een lokaal MKB-bedrijf had een verouderde website en geen helder zicht op zijn belangrijkste cijfers.',
-    challenge:
-      'De website leverde nauwelijks aanvragen op en belangrijke data stond verspreid over verschillende systemen en spreadsheets.',
-    solution:
-      'We bouwden een moderne, snelle website met duidelijke call-to-actions en koppelden een dashboard dat de belangrijkste cijfers automatisch samenbrengt.',
-    result:
-      'Een professionele uitstraling die meer aanvragen oplevert en een actueel overzicht waarmee de ondernemer sneller en beter onderbouwd beslissingen neemt.',
-    problem:
-      'Een verouderde website en versnipperde data zorgden voor weinig aanvragen en weinig inzicht.',
-    tags: ['Websites', 'Data dashboards'],
   },
 ]

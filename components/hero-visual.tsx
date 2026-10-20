@@ -27,18 +27,18 @@ export function HeroVisual() {
           <div className="rounded-xl border border-border bg-background/50 p-4">
             <div className="flex items-center gap-2 text-muted-foreground">
               <Zap className="size-4 text-primary" />
-              <span className="text-xs">Tijd bespaard</span>
+              <span className="text-xs">Reactie op je aanvraag</span>
             </div>
-            <p className="mt-2 text-2xl font-semibold tracking-tight">18u</p>
-            <p className="text-xs text-muted-foreground">deze week</p>
+            <p className="mt-2 text-2xl font-semibold tracking-tight">&lt; 1 dag</p>
+            <p className="text-xs text-muted-foreground">daar streven we naar</p>
           </div>
           <div className="rounded-xl border border-border bg-background/50 p-4">
             <div className="flex items-center gap-2 text-muted-foreground">
               <Workflow className="size-4 text-primary" />
-              <span className="text-xs">Taken automatisch</span>
+              <span className="text-xs">Kennismaking</span>
             </div>
-            <p className="mt-2 text-2xl font-semibold tracking-tight">94%</p>
-            <p className="text-xs text-muted-foreground">van het proces</p>
+            <p className="mt-2 text-2xl font-semibold tracking-tight">Gratis</p>
+            <p className="text-xs text-muted-foreground">incl. eerste analyse</p>
           </div>
         </div>
 
