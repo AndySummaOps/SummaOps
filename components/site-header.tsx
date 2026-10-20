@@ -47,10 +47,7 @@ export function SiteHeader() {
           className="flex items-center gap-2.5 transition-opacity hover:opacity-80"
           aria-label="SummaOps home"
         >
-          <Logo className="size-7" />
-          <span className="text-lg font-semibold tracking-tight">
-            Summa<span className="text-primary">Ops</span>
-          </span>
+          <Logo />
         </Link>
 
         <nav className="hidden items-center gap-1 md:flex" aria-label="Hoofdmenu">

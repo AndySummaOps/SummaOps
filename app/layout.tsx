@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://summaops.nl'),
+  metadataBase: new URL('https://jai-summaops.nl'),
   title: {
     default: 'SummaOps | Slimme IT- en AI-oplossingen voor het MKB',
     template: '%s | SummaOps',

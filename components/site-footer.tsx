@@ -32,10 +32,7 @@ export function SiteFooter() {
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
           <div className="max-w-sm">
             <Link href="/" className="flex items-center gap-2.5">
-              <Logo className="size-7" />
-              <span className="text-lg font-semibold tracking-tight">
-                Summa<span className="text-primary">Ops</span>
-              </span>
+              <Logo />
             </Link>
             <p className="mt-4 text-pretty text-sm leading-relaxed text-muted-foreground">
               Slimme IT- en AI-oplossingen voor het MKB. Meer tijd, minder

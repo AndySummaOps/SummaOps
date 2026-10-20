@@ -1,42 +1,35 @@
 import { cn } from '@/lib/utils'
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? ''
+
+/** Het SummaOps-beeldmerk (de "S"), los te gebruiken op kleine plekken. */
+export function LogoIcon({ className }: { className?: string }) {
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={`${basePath}/brand/summaops-icon.png`}
+      alt=""
+      aria-hidden="true"
+      width={256}
+      height={256}
+      className={cn('size-8 shrink-0 object-contain', className)}
+    />
+  )
+}
+
+/** Beeldmerk + woordmerk naast elkaar, voor header en footer. */
 export function Logo({ className }: { className?: string }) {
   return (
-    <span
-      className={cn(
-        'relative inline-flex items-center justify-center rounded-lg',
-        className,
-      )}
-      aria-hidden="true"
-    >
-      <svg viewBox="0 0 32 32" fill="none" className="size-full">
-        <rect
-          width="32"
-          height="32"
-          rx="9"
-          fill="url(#summaops-grad)"
-        />
-        <path
-          d="M11 12.5c0-1.4 1.2-2.5 3-2.5h4.2c1.1 0 2 .5 2.5 1.4M21 19.5c0 1.4-1.2 2.5-3 2.5h-4.2c-1.1 0-2-.5-2.5-1.4"
-          stroke="white"
-          strokeWidth="2"
-          strokeLinecap="round"
-        />
-        <circle cx="16" cy="16" r="2.1" fill="white" />
-        <defs>
-          <linearGradient
-            id="summaops-grad"
-            x1="0"
-            y1="0"
-            x2="32"
-            y2="32"
-            gradientUnits="userSpaceOnUse"
-          >
-            <stop stopColor="#3bc6f0" />
-            <stop offset="1" stopColor="#7b5be0" />
-          </linearGradient>
-        </defs>
-      </svg>
+    <span className={cn('inline-flex items-center gap-2', className)}>
+      <LogoIcon />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={`${basePath}/brand/summaops-wordmark.png`}
+        alt="SummaOps"
+        width={589}
+        height={96}
+        className="h-5 w-auto"
+      />
     </span>
   )
 }
