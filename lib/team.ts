@@ -28,7 +28,7 @@ export const team: TeamMember[] = [
     role: 'Mede-oprichter, techniek & AI',
     email: 'andy@jai-summaops.nl',
     intro:
-      'Andy leidt samen met Jim SummaOps en is verantwoordelijk voor de techniek. Hij zorgt dat een goed idee ook echt werkt.',
+      'Andy werkt samen met Jim en is verantwoordelijk voor de techniek. Hij zorgt dat een goed idee ook echt werkt.',
     background:
       'Andy komt uit Heerlen, woont in Vaals en werkt als AI-specialist. Hij deed IT-ervaring op bij Command Alkon en NLcom en leerde als assistent-manager bij Lidl waar processen op de werkvloer vastlopen.',
     responsibility:
@@ -50,7 +50,7 @@ export const team: TeamMember[] = [
     role: 'Mede-oprichter, strategie & operatie',
     email: 'jim@jai-summaops.nl',
     intro:
-      'Jim leidt samen met Andy SummaOps en is verantwoordelijk voor strategie en operatie. Hij zorgt dat we doen wat we beloven.',
+      'Jim werkt samen met Andy en is verantwoordelijk voor strategie en operatie. Hij zorgt dat we doen wat we beloven.',
     background:
       'Jim komt uit Kerkrade en woont in Landgraaf. Hij heeft 22 jaar ervaring in industriële automatisering, groeide van ontwikkelaar door tot multidisciplinair manager en overziet complexe systemen snel.',
     responsibility:
