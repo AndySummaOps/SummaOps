@@ -27,7 +27,7 @@ import { team } from '@/lib/team'
 export const metadata: Metadata = {
   title: 'Slimme IT- en AI-oplossingen voor het MKB',
   description:
-    'SummaOps bouwt praktische IT- en AI-oplossingen voor MKB-bedrijven in Limburg en heel Nederland. Meer tijd, minder handmatig werk.',
+    'SummaOps bouwt praktische IT- en AI-oplossingen voor MKB-bedrijven in de regio Parkstad. Meer tijd, minder handmatig werk.',
 }
 
 const problems = [
@@ -130,7 +130,7 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
           <div>
             <Reveal>
-              <SectionLabel>AI- &amp; IT-partner voor het MKB</SectionLabel>
+              <SectionLabel>AI- &amp; IT-partner voor het MKB in Parkstad</SectionLabel>
             </Reveal>
             <Reveal delay={80}>
               <h1 className="mt-6 text-balance text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl md:leading-[1.05]">
@@ -357,9 +357,10 @@ export default function HomePage() {
                   <span className="text-gradient">verder willen helpen</span>
                 </h2>
                 <p className="mt-4 max-w-xl text-pretty leading-relaxed text-muted-foreground">
-                  Achter SummaOps zitten Andy Ermers en Jim Ladeur. Samen bepalen
-                  we welke kansen er bij jouw bedrijf liggen; Andy bouwt de
-                  oplossing. Je praat dus altijd direct met de mensen die het werk
+                  Achter SummaOps zitten Andy Ermers en Jim Ladeur, gelijkwaardige
+                  partners. Samen bepalen we welke kansen er bij jouw bedrijf
+                  liggen. Andy zorgt voor de techniek, Jim voor de strategie en de
+                  operatie. Je praat dus altijd direct met de mensen die het werk
                   doen.
                 </p>
                 <Link
@@ -398,23 +399,17 @@ export default function HomePage() {
             <SectionHeading
               label="Cases"
               title="Wat we bouwen"
-              description="Ons eerste klantproject, en voorbeelden van wat we voor jouw bedrijf kunnen maken."
+              description="Ons eerste klantproject: van verouderde website naar aanvragen via web en WhatsApp."
             />
           </Reveal>
-          <div className="mt-14 grid gap-5 lg:grid-cols-3">
+          <div className="mx-auto mt-14 grid max-w-5xl gap-5">
             {cases.map((c, i) => (
               <Reveal key={c.slug} delay={i * 80}>
-                <div className="flex h-full flex-col rounded-2xl border border-border bg-card/50 p-6">
-                  <span
-                    className={`inline-flex w-fit items-center gap-2 rounded-full px-3 py-1 text-xs font-medium ${
-                      c.kind === 'klant'
-                        ? 'bg-primary/15 text-primary'
-                        : 'border border-border text-muted-foreground'
-                    }`}
-                  >
+                <div className="flex h-full flex-col rounded-2xl border border-border bg-card/50 p-6 sm:p-8">
+                  <span className="inline-flex w-fit items-center gap-2 rounded-full bg-primary/15 px-3 py-1 text-xs font-medium text-primary">
                     {c.label}
                   </span>
-                  <div className="mt-5 space-y-4 text-sm">
+                  <div className="mt-5 grid gap-6 text-sm md:grid-cols-3">
                     <div>
                       <p className="font-semibold text-foreground">Probleem</p>
                       <p className="mt-1 leading-relaxed text-muted-foreground">
@@ -444,7 +439,7 @@ export default function HomePage() {
                 href="/cases"
                 className="group inline-flex items-center gap-1.5 text-sm font-semibold text-primary"
               >
-                Bekijk alle cases
+                Bekijk de hele case
                 <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
             </div>

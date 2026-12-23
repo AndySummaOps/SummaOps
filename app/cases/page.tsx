@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { CheckCircle2 } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 import { PageHero } from '@/components/page-hero'
 import { CtaSection } from '@/components/cta-section'
@@ -7,7 +8,7 @@ import { cases } from '@/lib/cases'
 export const metadata: Metadata = {
   title: 'Cases — Wat we bouwen',
   description:
-    'Bekijk wat SummaOps bouwt voor MKB-bedrijven: de nieuwe website van Sonilux Verhuur en voorbeelden van automatisering en AI-assistenten.',
+    'Bekijk wat SummaOps bouwt voor MKB-bedrijven: de nieuwe website en AI-assistent op WhatsApp van Sonilux Verhuur.',
 }
 
 export default function CasesPage() {
@@ -21,7 +22,7 @@ export default function CasesPage() {
             <span className="text-gradient">en wat het oplevert</span>
           </>
         }
-        description="SummaOps is in 2026 gestart. Hieronder ons eerste klantproject, en voorbeelden van oplossingen die we voor jouw bedrijf kunnen bouwen."
+        description="SummaOps is in 2026 gestart. Hieronder lees je wat we voor onze eerste klant bouwden."
       />
 
       <section className="px-5 py-16 sm:px-8 sm:py-24">
@@ -31,13 +32,7 @@ export default function CasesPage() {
               <article className="overflow-hidden rounded-3xl border border-border bg-card/50">
                 <div className="flex flex-col gap-8 p-7 sm:p-10 lg:flex-row lg:items-start">
                   <div className="lg:w-64 lg:shrink-0">
-                    <span
-                      className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-sm font-medium ${
-                        c.kind === 'klant'
-                          ? 'bg-primary/15 text-primary'
-                          : 'border border-border text-muted-foreground'
-                      }`}
-                    >
+                    <span className="inline-flex items-center gap-2 rounded-full bg-primary/15 px-3.5 py-1.5 text-sm font-medium text-primary">
                       {c.label}
                     </span>
                     <div className="mt-5 flex flex-wrap gap-2">
@@ -75,6 +70,22 @@ export default function CasesPage() {
                         {c.result}
                       </p>
                     </div>
+                    <div className="border-t border-border pt-6 sm:col-span-2">
+                      <p className="text-sm font-semibold text-foreground">
+                        Wat we bouwden
+                      </p>
+                      <ul className="mt-3 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
+                        {c.features.map((f) => (
+                          <li
+                            key={f}
+                            className="flex items-start gap-2.5 text-sm leading-relaxed text-muted-foreground"
+                          >
+                            <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-primary" />
+                            {f}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
                   </div>
                 </div>
               </article>
@@ -85,7 +96,7 @@ export default function CasesPage() {
         <Reveal>
           <p className="mx-auto mt-12 max-w-2xl text-center text-sm leading-relaxed text-muted-foreground">
             Benieuwd wat er voor jouw bedrijf mogelijk is? In een vrijblijvend
-            gesprek vertellen we graag meer over vergelijkbare trajecten.
+            gesprek kijken we graag met je mee.
           </p>
         </Reveal>
       </section>

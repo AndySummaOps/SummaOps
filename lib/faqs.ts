@@ -7,7 +7,7 @@ export const faqs: Faq[] = [
   {
     question: 'Voor welke bedrijven is SummaOps geschikt?',
     answer:
-      'We werken vooral met MKB-bedrijven: lokale ondernemers, dienstverleners, verhuurbedrijven, productiebedrijven, winkels en andere bedrijven die slimmer willen werken. Of je nu een klein team hebt of flink groeit — als er handmatig werk te besparen valt, kunnen we helpen.',
+      'We werken voor MKB-bedrijven in de regio Parkstad: lokale ondernemers, dienstverleners, verhuurbedrijven, productiebedrijven, winkels en andere bedrijven die slimmer willen werken. Of je nu een klein team hebt of flink groeit — als er handmatig werk te besparen valt, kunnen we helpen.',
   },
   {
     question: 'Moet ik technische kennis hebben?',
@@ -52,11 +52,11 @@ export const faqs: Faq[] = [
   {
     question: 'Wie zitten er achter SummaOps?',
     answer:
-      'SummaOps is in juli 2026 opgericht door Andy Ermers en Jim Ladeur. Samen bepalen ze welke kansen er bij een bedrijf liggen; Andy bouwt en implementeert de oplossingen. Je hebt dus altijd direct contact met de mensen die het werk doen.',
+      'SummaOps is in juli 2026 opgericht door Andy Ermers en Jim Ladeur. Ze runnen het bedrijf als gelijkwaardige partners en bepalen samen welke kansen er bij een bedrijf liggen. Andy is verantwoordelijk voor de techniek, Jim voor de strategie en de operatie. Je hebt dus altijd direct contact met de mensen die het werk doen.',
   },
   {
-    question: 'Werken jullie alleen in Limburg?',
+    question: 'In welke regio werken jullie?',
     answer:
-      'We zijn geworteld in Limburg, maar werken voor ondernemers door heel Nederland. Het meeste werk doen we online, en we komen graag bij je langs als dat beter werkt.',
+      'We werken voor MKB-bedrijven in de regio Parkstad: Heerlen, Kerkrade, Landgraaf, Brunssum en omgeving. Het meeste werk doen we online, en we komen graag bij je langs als dat beter werkt.',
   },
 ]

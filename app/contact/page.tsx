@@ -7,7 +7,7 @@ import { ContactForm } from '@/components/contact-form'
 export const metadata: Metadata = {
   title: 'Contact opnemen',
   description:
-    'Neem contact op met SummaOps voor slimme IT- en AI-oplossingen voor je MKB-bedrijf. Vrijblijvend kennismaken in Limburg en heel Nederland.',
+    'Neem contact op met SummaOps voor slimme IT- en AI-oplossingen voor je MKB-bedrijf. Vrijblijvend kennismaken in de regio Parkstad.',
 }
 
 const details = [
@@ -22,7 +22,7 @@ const details = [
     label: 'Werkwijze',
     value: 'Online, of bij jou op locatie',
   },
-  { icon: MapPin, label: 'Regio', value: 'Limburg, Nederland' },
+  { icon: MapPin, label: 'Regio', value: 'Parkstad, Limburg' },
   { icon: Clock, label: 'Reactietijd', value: 'Binnen 1 werkdag' },
 ]
 

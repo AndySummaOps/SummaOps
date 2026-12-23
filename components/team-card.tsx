@@ -34,6 +34,12 @@ export function TeamAvatar({
   )
 }
 
+const sections = [
+  { key: 'background', label: 'Achtergrond' },
+  { key: 'responsibility', label: 'Rol bij SummaOps' },
+  { key: 'vision', label: 'Kijk op AI' },
+] as const
+
 export function TeamCard({ member }: { member: TeamMember }) {
   return (
     <article className="flex h-full flex-col rounded-3xl border border-border bg-card/50 p-7 sm:p-9">
@@ -48,34 +54,35 @@ export function TeamCard({ member }: { member: TeamMember }) {
       <p className="mt-6 text-pretty leading-relaxed text-foreground">
         {member.intro}
       </p>
-      <div className="mt-4 space-y-4 text-pretty text-sm leading-relaxed text-muted-foreground">
-        {member.bio.map((p) => (
-          <p key={p}>{p}</p>
+      <dl className="mt-6 space-y-5 text-sm leading-relaxed">
+        {sections.map(({ key, label }) => (
+          <div key={key}>
+            <dt className="font-semibold text-foreground">{label}</dt>
+            <dd className="mt-1 text-pretty text-muted-foreground">
+              {member[key]}
+            </dd>
+          </div>
         ))}
-      </div>
+      </dl>
 
-      {member.highlights.length > 0 && (
-        <ul className="mt-6 space-y-2.5">
-          {member.highlights.map((h) => (
-            <li
-              key={h}
-              className="flex items-start gap-2.5 text-sm text-muted-foreground"
-            >
-              <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-primary" />
-              {h}
-            </li>
-          ))}
-        </ul>
-      )}
+      <ul className="mt-6 space-y-2.5">
+        {member.highlights.map((h) => (
+          <li
+            key={h}
+            className="flex items-start gap-2.5 text-sm text-muted-foreground"
+          >
+            <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-primary" />
+            {h}
+          </li>
+        ))}
+      </ul>
 
-      {member.quote && (
-        <blockquote className="mt-6 rounded-2xl border border-primary/20 bg-primary/5 p-5">
-          <Quote className="size-5 text-primary" aria-hidden="true" />
-          <p className="mt-2 text-pretty text-sm italic leading-relaxed text-foreground">
-            {member.quote}
-          </p>
-        </blockquote>
-      )}
+      <blockquote className="mt-6 rounded-2xl border border-primary/20 bg-primary/5 p-5">
+        <Quote className="size-5 text-primary" aria-hidden="true" />
+        <p className="mt-2 text-pretty text-sm italic leading-relaxed text-foreground">
+          {member.quote}
+        </p>
+      </blockquote>
 
       <div className="mt-auto flex flex-wrap items-center gap-2 pt-6">
         {member.traits.map((t) => (
@@ -86,15 +93,13 @@ export function TeamCard({ member }: { member: TeamMember }) {
             {t}
           </span>
         ))}
-        {member.email && (
-          <a
-            href={`mailto:${member.email}`}
-            className="ml-auto inline-flex items-center gap-1.5 text-sm font-medium text-primary transition-colors hover:text-foreground"
-          >
-            <Mail className="size-4" />
-            {member.email}
-          </a>
-        )}
+        <a
+          href={`mailto:${member.email}`}
+          className="ml-auto inline-flex items-center gap-1.5 text-sm font-medium text-primary transition-colors hover:text-foreground"
+        >
+          <Mail className="size-4" />
+          {member.email}
+        </a>
       </div>
     </article>
   )

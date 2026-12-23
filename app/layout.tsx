@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: '%s | SummaOps',
   },
   description:
-    'SummaOps bouwt praktische IT- en AI-oplossingen voor MKB-bedrijven in Limburg en heel Nederland. Meer tijd, minder handmatig werk: procesautomatisering, websites, data dashboards, chatbots en maatwerk software.',
+    'SummaOps bouwt praktische IT- en AI-oplossingen voor MKB-bedrijven in de regio Parkstad. Meer tijd, minder handmatig werk: procesautomatisering, websites, data dashboards, chatbots en maatwerk software.',
   keywords: [
     'AI oplossingen voor MKB',
     'IT oplossingen voor MKB',
@@ -27,6 +27,8 @@ export const metadata: Metadata = {
     'data dashboard MKB',
     'AI automatisering bedrijf',
     'digitale groei MKB',
+    'AI bedrijf Parkstad',
+    'AI bedrijf Heerlen',
     'AI bedrijf Limburg',
   ],
   authors: [{ name: 'Andy Ermers' }, { name: 'Jim Ladeur' }],
@@ -37,7 +39,7 @@ export const metadata: Metadata = {
     siteName: 'SummaOps',
     title: 'SummaOps | Slimme IT- en AI-oplossingen voor het MKB',
     description:
-      'Praktische IT- en AI-oplossingen voor MKB-bedrijven. Meer tijd, minder handmatig werk.',
+      'Praktische IT- en AI-oplossingen voor MKB-bedrijven in de regio Parkstad. Meer tijd, minder handmatig werk.',
   },
   robots: { index: true, follow: true },
   generator: 'v0.app',

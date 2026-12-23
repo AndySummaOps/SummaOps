@@ -36,7 +36,7 @@ export function SiteFooter() {
             </Link>
             <p className="mt-4 text-pretty text-sm leading-relaxed text-muted-foreground">
               Slimme IT- en AI-oplossingen voor het MKB. Meer tijd, minder
-              handmatig werk — voor ondernemers in Limburg en heel Nederland.
+              handmatig werk — voor ondernemers in de regio Parkstad.
             </p>
           </div>
 
@@ -74,7 +74,7 @@ export function SiteFooter() {
               </li>
               <li className="flex items-center gap-2.5">
                 <MapPin className="size-4 text-primary" />
-                Limburg, Nederland
+                Parkstad, Limburg
               </li>
             </ul>
             <Link

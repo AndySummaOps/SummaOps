@@ -16,7 +16,7 @@ import { team } from '@/lib/team'
 export const metadata: Metadata = {
   title: 'Over ons — Slimmer werken met IT en AI',
   description:
-    'Maak kennis met Andy Ermers en Jim Ladeur, de oprichters van SummaOps. Samen helpen ze MKB-bedrijven slimmer werken met praktische IT- en AI-oplossingen.',
+    'Maak kennis met Andy Ermers en Jim Ladeur, de oprichters van SummaOps. Samen helpen ze MKB-bedrijven in de regio Parkstad slimmer werken met praktische IT- en AI-oplossingen.',
 }
 
 const values = [
@@ -79,8 +79,13 @@ export default function OverOnsPage() {
                 ingewikkelder.
               </p>
               <p>
+                Andy en Jim runnen SummaOps als gelijkwaardige partners, 50/50.
+                Andy is verantwoordelijk voor de techniek, Jim voor de strategie
+                en de operatie. De koers bepalen ze samen.
+              </p>
+              <p>
                 We werken grotendeels online, en komen graag langs als dat beter
-                werkt. Geworteld in Limburg, actief door heel Nederland.
+                werkt. We richten ons op MKB-bedrijven in de regio Parkstad.
               </p>
             </div>
           </Reveal>
@@ -91,7 +96,7 @@ export default function OverOnsPage() {
                 { k: 'Opgericht', v: 'Juli 2026' },
                 { k: 'Oprichters', v: 'Andy & Jim' },
                 { k: 'Werkwijze', v: 'Online én op locatie' },
-                { k: 'Onze regio', v: 'Limburg & heel NL' },
+                { k: 'Onze regio', v: 'Parkstad' },
               ].map((item, i) => (
                 <div
                   key={item.k}
@@ -162,7 +167,7 @@ export default function OverOnsPage() {
               Voor wie we werken
             </h2>
             <p className="mt-3 max-w-2xl text-pretty leading-relaxed text-muted-foreground">
-              Lokale bedrijven, dienstverleners, verhuurbedrijven,
+              MKB-bedrijven in de regio Parkstad: dienstverleners, verhuurbedrijven,
               productiebedrijven, winkels en andere ondernemers die slimmer willen
               werken — ongeacht of je net begint met digitaliseren of al een stap
               verder bent.
